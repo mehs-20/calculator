@@ -8,7 +8,7 @@ document.write("You may use this calculator to do any of the following operation
 document.write("addition(+), subtraction(-), modulus/remainder(%), division(/), or multiplication (*)")
 
 //accepts user input
-function()
+
 const x = prompt("Enter your first number");
 const y = prompt("Enter your second number");
 
